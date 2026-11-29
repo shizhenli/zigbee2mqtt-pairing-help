@@ -25,7 +25,7 @@ Verify the USB coordinator is detected: the log should show the adapter type and
 
 ## Verification test
 
-After restarting, open the Network tab and click the refresh control. Wait up to 30 seconds. A working setup shows the coordinator node and any routers. If the map remains blank while devices still report state, clear the browser cache or open the frontend in a private window and retry.
+After restarting, open the Network tab and click the refresh control. A 30-second wait is not a universal timeout: on a large mesh, the documented scan can take about two minutes. While waiting, check three separate things rather than refreshing repeatedly: the request was sent, the MQTT broker/connection is active, and a scan is already in progress. If the map remains blank after the scan interval and devices still report state, clear the browser cache or open the frontend in a private window and retry once.
 
 ## Rollback and recovery
 
