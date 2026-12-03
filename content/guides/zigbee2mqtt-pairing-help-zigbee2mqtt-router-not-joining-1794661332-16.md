@@ -33,8 +33,6 @@ After pairing, open the network map and refresh. You should see the coordinator 
 
 ## Rollback and recovery
 
-If changes make things worse, restore your previous configuration.yaml and restart. Remove the failed router entry from the frontend before retrying. For guided diagnosis,
+If changes make things worse, restore your previous configuration.yaml and restart. Remove the failed router entry from the frontend before retrying. For guided diagnosis, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

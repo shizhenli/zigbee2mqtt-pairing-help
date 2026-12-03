@@ -35,8 +35,6 @@ If it still fails, this is a **zigbee2mqtt device unavailable after restart** ca
 
 ## Recovery note
 
-If clearing retained messages makes things worse, restore your previous `configuration.yaml` and database backup before retrying. For a guided diagnosis,
+If clearing retained messages makes things worse, restore your previous `configuration.yaml` and database backup before retrying. For a guided diagnosis, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

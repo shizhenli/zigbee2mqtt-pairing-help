@@ -35,8 +35,6 @@ After the steps above, toggle the device physically or via the frontend and conf
 
 If changes made during diagnosis worsen the issue, restore your previous configuration.yaml and database.db backup, then restart. Keep the coordinator on a powered USB hub to avoid reconnection drops.
 
-If the device still does not return,
+If the device still does not return, [ask for help](/#consult) with your log excerpt and device model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and device model.

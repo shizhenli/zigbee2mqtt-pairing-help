@@ -29,8 +29,6 @@ Bring a device that paired before within one metre of the coordinator and start 
 
 ## Verify and recover
 
-After any change, repeat the join and confirm the device appears with a model name in the frontend. If you altered channel or pan ID during diagnosis, restore the previous values and restart before re-pairing existing devices. If the device still never appears,
+After any change, repeat the join and confirm the device appears with a model name in the frontend. If you altered channel or pan ID during diagnosis, restore the previous values and restart before re-pairing existing devices. If the device still never appears, [ask for help](/#consult) with your log excerpt.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt.

@@ -29,10 +29,8 @@ Trigger the device (e.g., press a button or open a sensor) and watch the Zigbee2
 
 ## Rollback and Recovery
 
-If the device still stops responding, remove it from Zigbee2MQTT (via the frontend), reset the device to factory settings, and pair it again. This clears any corrupted network keys. If the problem persists, your coordinator or device may have a hardware fault. For personalized diagnosis,
+If the device still stops responding, remove it from Zigbee2MQTT (via the frontend), reset the device to factory settings, and pair it again. This clears any corrupted network keys. If the problem persists, your coordinator or device may have a hardware fault. For personalized diagnosis, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).
 
 By methodically checking link quality, interference, and firmware, you can often resolve the 'pairs but stops responding' issue without replacing hardware.

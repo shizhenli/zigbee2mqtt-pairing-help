@@ -31,8 +31,6 @@ Stop Zigbee2MQTT, start it in the foreground, and watch the log. A healthy start
 
 If a recent configuration edit caused this, restore your previous `configuration.yaml` from backup before changing permissions further. Keep a copy of the working by-id path so future reboots do not break startup. If the adapter remains invisible to the host, the hardware or cable may need replacement.
 
-For a guided review of your logs and configuration,
+For a guided review of your logs and configuration, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

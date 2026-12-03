@@ -35,8 +35,6 @@ Remove and re-pair the device while watching the Zigbee2MQTT log. A clean interv
 
 If changes make things worse, restore your previous configuration.yaml and restart Zigbee2MQTT. Re-pair the device only after the coordinator is stable.
 
-For a guided review of your logs,
+For a guided review of your logs, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

@@ -27,8 +27,6 @@ After re-interviewing, toggle the device physically and watch the state in the f
 ## Rollback and recovery
 If the device worked before a recent change, restore your previous Zigbee2MQTT configuration backup and restart the service. Remove and re-pair only after the rollback, so you do not carry a bad interview forward.
 
-If these checks do not restore reporting,
+If these checks do not restore reporting, [ask for help](/#consult) with your log excerpt and device model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and device model.

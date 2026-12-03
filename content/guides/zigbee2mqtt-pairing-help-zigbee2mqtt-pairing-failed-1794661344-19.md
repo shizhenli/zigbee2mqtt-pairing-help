@@ -29,10 +29,8 @@ Place the device within one meter of the coordinator, start permit join, and res
 
 ## Rollback and recovery
 
-If you changed the channel or serial settings, revert them and restart Zigbee2MQTT before further testing. Do not remove existing devices during diagnosis. If the coordinator still shows no join traffic,
+If you changed the channel or serial settings, revert them and restart Zigbee2MQTT before further testing. Do not remove existing devices during diagnosis. If the coordinator still shows no join traffic, [ask for help](/#consult) with your log excerpt and coordinator model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and coordinator model.
 
 Once a join message appears, complete the interview before moving the device.

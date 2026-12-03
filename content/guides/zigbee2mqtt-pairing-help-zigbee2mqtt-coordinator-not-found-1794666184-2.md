@@ -31,8 +31,6 @@ After fixing the path or permissions, restart Zigbee2MQTT and watch the log. Suc
 
 ## Rollback and Recovery
 
-If you edited configuration.yaml, revert to the previous working serial port path and restart. Keep a backup of your configuration before changes. For persistent issues,
+If you edited configuration.yaml, revert to the previous working serial port path and restart. Keep a backup of your configuration before changes. For persistent issues, [ask for help](/#consult) with your log excerpt and adapter model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and adapter model.

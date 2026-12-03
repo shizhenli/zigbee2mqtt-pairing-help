@@ -31,8 +31,6 @@ To isolate the fault, try pairing a different Zigbee device that previously work
 
 If you changed any settings, revert them before further testing. Restart Zigbee2MQTT and the coordinator, then attempt pairing once more. If the device still does not appear, consult the device manual for a reset procedure and try again.
 
-For personalized diagnosis,
+For personalized diagnosis, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

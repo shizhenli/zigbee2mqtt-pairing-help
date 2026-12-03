@@ -29,8 +29,6 @@ With permit join active, watch the Zigbee2MQTT logs (Settings → Logs). You sho
 
 ## Rollback and Recovery
 
-If you changed any settings during diagnosis, revert them. Restart Zigbee2MQTT to clear any stuck state. If the device still does not appear, consider resetting the device to factory defaults and retrying. For persistent issues,
+If you changed any settings during diagnosis, revert them. Restart Zigbee2MQTT to clear any stuck state. If the device still does not appear, consider resetting the device to factory defaults and retrying. For persistent issues, [ask for help](/#consult) with your logs and device model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and device model.

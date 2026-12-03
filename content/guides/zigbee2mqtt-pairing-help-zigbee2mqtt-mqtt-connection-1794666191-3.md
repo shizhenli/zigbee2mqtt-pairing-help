@@ -33,8 +33,6 @@ Restart Zigbee2MQTT and inspect the log for a successful MQTT connection message
 
 ## Rollback and Recovery
 
-If a recent configuration edit caused the failure, restore the previous `configuration.yaml` from backup and restart. Keep a known-good copy before further changes. If the checks above do not resolve the publish failure,
+If a recent configuration edit caused the failure, restore the previous `configuration.yaml` from backup and restart. Keep a known-good copy before further changes. If the checks above do not resolve the publish failure, [ask for help](/#consult) with your log excerpt and broker details.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and broker details.

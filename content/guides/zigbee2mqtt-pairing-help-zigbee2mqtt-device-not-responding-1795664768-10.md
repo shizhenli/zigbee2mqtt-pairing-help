@@ -31,8 +31,6 @@ Remove the device from Zigbee2MQTT, reset it, and pair it again while watching t
 
 If the device worked before a recent change, roll back that change. For example, if you updated Zigbee2MQTT, revert to the previous version. If the device never worked reliably, consider replacing it or adding a Zigbee router nearby to strengthen the mesh.
 
-If these steps don't resolve your **zigbee2mqtt device not responding** issue,
+If these steps don't resolve your **zigbee2mqtt device not responding** issue, [ask for help](/#consult) for personalized troubleshooting.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) for personalized troubleshooting.

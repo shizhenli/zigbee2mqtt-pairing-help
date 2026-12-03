@@ -29,8 +29,6 @@ With the corrected path and group membership, restart Zigbee2MQTT and watch the 
 
 ## Rollback and recovery
 
-If changes make things worse, restore your previous configuration file and re-add the original serial path. Keep a backup before editing. For guided diagnosis,
+If changes make things worse, restore your previous configuration file and re-add the original serial path. Keep a backup before editing. For guided diagnosis, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

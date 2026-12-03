@@ -29,8 +29,6 @@ With permit join active, reset the device once more and watch the Zigbee2MQTT lo
 
 ## Rollback and recovery
 
-If you changed coordinator channel or network key while troubleshooting, restore the previous configuration and restart Zigbee2MQTT before retrying. Remove any half-created device entry so the next join starts clean. If the device still never appears after these checks,
+If you changed coordinator channel or network key while troubleshooting, restore the previous configuration and restart Zigbee2MQTT before retrying. Remove any half-created device entry so the next join starts clean. If the device still never appears after these checks, [ask for help](/#consult) with your log excerpt and device model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and device model.

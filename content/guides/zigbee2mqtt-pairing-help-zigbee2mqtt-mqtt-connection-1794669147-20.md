@@ -31,8 +31,6 @@ Use an MQTT client such as mosquitto_sub to subscribe to zigbee2mqtt/#. Restart 
 
 If a recent configuration edit caused the failure, restore the previous configuration file and restart. Keep a backup before further changes so you can return to a known working state.
 
-If the log still shows connection refused or timeout errors after these checks,
+If the log still shows connection refused or timeout errors after these checks, [ask for help](/#consult) with your configuration and log excerpt.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your configuration and log excerpt.

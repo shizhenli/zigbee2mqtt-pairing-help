@@ -29,8 +29,6 @@ With the coordinator confirmed and the device reset, start **zigbee2mqtt permit 
 
 ## Rollback and recovery
 
-If you changed coordinator firmware or USB port, revert to the previous working setup and restart Zigbee2MQTT before further testing. If the coordinator remains unresponsive, stop permit join and power-cycle the USB coordinator, then restart the add-on. For deeper diagnosis,
+If you changed coordinator firmware or USB port, revert to the previous working setup and restart Zigbee2MQTT before further testing. If the coordinator remains unresponsive, stop permit join and power-cycle the USB coordinator, then restart the add-on. For deeper diagnosis, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

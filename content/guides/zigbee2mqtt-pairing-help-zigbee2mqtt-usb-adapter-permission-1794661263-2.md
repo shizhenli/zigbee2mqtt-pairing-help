@@ -29,8 +29,6 @@ Restart Zigbee2MQTT and watch the first lines of the log. Success means the coor
 
 ## Rollback and recovery
 
-If you changed group membership or the device path, revert configuration.yaml to the previous path and remove the user from dialout with `sudo gpasswd -d zigbee2mqtt dialout`, then restart. Keep a copy of the working configuration before editing. For a controlled diagnosis of your specific setup,
+If you changed group membership or the device path, revert configuration.yaml to the previous path and remove the user from dialout with `sudo gpasswd -d zigbee2mqtt dialout`, then restart. Keep a copy of the working configuration before editing. For a controlled diagnosis of your specific setup, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

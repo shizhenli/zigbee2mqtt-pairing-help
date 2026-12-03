@@ -29,8 +29,6 @@ After re-interviewing and improving signal, restart Zigbee2MQTT and observe the 
 
 ## Rollback and recovery
 
-If changes make things worse, remove the device from Zigbee2MQTT (force remove if needed), reset the device per its manual, and pair again. If the problem persists, your **zigbee2mqtt device offline** issue may require deeper diagnosis. For personalized assistance,
+If changes make things worse, remove the device from Zigbee2MQTT (force remove if needed), reset the device per its manual, and pair again. If the problem persists, your **zigbee2mqtt device offline** issue may require deeper diagnosis. For personalized assistance, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

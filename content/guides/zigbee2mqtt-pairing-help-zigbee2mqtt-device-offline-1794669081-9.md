@@ -33,8 +33,6 @@ Trigger the device physically (press its button or open the contact) and watch t
 
 ## Rollback and recovery
 
-If the device still does not report, power-cycle it and re-run permit join for 60 seconds. If entities remain unavailable after a second restart, restore your last working `configuration.yaml` backup before making further changes. For guided diagnosis,
+If the device still does not report, power-cycle it and re-run permit join for 60 seconds. If entities remain unavailable after a second restart, restore your last working `configuration.yaml` backup before making further changes. For guided diagnosis, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

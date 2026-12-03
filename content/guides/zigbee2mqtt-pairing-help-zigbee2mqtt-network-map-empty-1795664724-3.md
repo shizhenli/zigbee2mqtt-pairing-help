@@ -6,6 +6,7 @@ seo_description: "Troubleshoot an empty Zigbee2MQTT network map when the coordin
 keywords:
   - "zigbee2mqtt network map empty"
 date: 2026-11-29T11:13:27+08:00
+lastmod: 2026-11-29T21:24:25+08:00
 publishDate: 2026-11-29T11:13:27+08:00
 draft: false
 categories:

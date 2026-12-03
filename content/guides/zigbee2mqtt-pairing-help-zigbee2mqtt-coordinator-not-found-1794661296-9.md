@@ -31,8 +31,6 @@ After correcting the path or permissions, restart Zigbee2MQTT and watch the firs
 
 If you changed `configuration.yaml`, restore the previous `serial.port` value and restart to return to a known state. Keep a copy of the working configuration before editing again.
 
-If these checks do not resolve it,
+If these checks do not resolve it, [ask for help](/#consult) with your log excerpt and the `by-id` output.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and the `by-id` output.

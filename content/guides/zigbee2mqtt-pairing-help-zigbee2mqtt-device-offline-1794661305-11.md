@@ -33,8 +33,6 @@ Trigger the device physically, such as pressing its button or opening the contac
 
 If you changed the device location or re-paired it, and behaviour gets worse, remove the device and pair it once more from its final position. Keep a note of the original settings so you can restore them if the new placement does not help.
 
-If the checks above do not explain the drop-off,
+If the checks above do not explain the drop-off, [ask for help](/#consult) with your interview status and link quality values.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your interview status and link quality values.

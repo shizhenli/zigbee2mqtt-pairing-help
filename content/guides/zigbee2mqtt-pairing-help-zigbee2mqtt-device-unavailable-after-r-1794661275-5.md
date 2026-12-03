@@ -31,8 +31,6 @@ Remove and re-pair the device while watching the log until the interview complet
 
 Stop Zigbee2MQTT, back up the coordinator database file, and restart with the device powered and close to the coordinator. If the entry is still missing, re-pair once more and confirm the database file timestamp changes. Keep the backup until the device survives two restarts.
 
-A **zigbee2mqtt device unavailable after restart** usually means the pairing never persisted, not that the hardware failed. If the log still shows no interview after a clean re-pair,
+A **zigbee2mqtt device unavailable after restart** usually means the pairing never persisted, not that the hardware failed. If the log still shows no interview after a clean re-pair, [ask for help](/#consult) with the log excerpt and coordinator model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with the log excerpt and coordinator model.

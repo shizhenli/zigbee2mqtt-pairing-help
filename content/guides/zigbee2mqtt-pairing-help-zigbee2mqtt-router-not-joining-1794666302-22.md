@@ -29,8 +29,6 @@ After a successful join, open the network map again. You should see the coordina
 
 ## Rollback and recovery
 
-If changes make things worse, restore your previous configuration.yaml from backup and restart. For persistent issues,
+If changes make things worse, restore your previous configuration.yaml from backup and restart. For persistent issues, [ask for help](/#consult) with your logs and adapter model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and adapter model.

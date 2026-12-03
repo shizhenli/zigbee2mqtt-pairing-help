@@ -29,10 +29,8 @@ After fixing permissions and configuration, restart Zigbee2MQTT. Watch the logs:
 
 ## Rollback and recovery
 
-If changes cause new problems, revert the group membership with `sudo gpasswd -d yourusername dialout` and restore your previous `configuration.yaml`. Keep a backup before editing. For persistent issues,
+If changes cause new problems, revert the group membership with `sudo gpasswd -d yourusername dialout` and restore your previous `configuration.yaml`. Keep a backup before editing. For persistent issues, [ask for help](/#consult) with your logs and `ls -l` output.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and `ls -l` output.
 
 Once permissions are correct, Zigbee2MQTT will open the coordinator and proceed to pairing your new device.

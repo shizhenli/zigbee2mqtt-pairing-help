@@ -29,11 +29,9 @@ After adjusting permissions, verify by running `sudo -u your_username ls /dev/tt
 
 ## Restart and verify
 
-Restart Zigbee2MQTT. The coordinator should now be found. If it still fails, double-check the path and consider udev rules for persistent naming. If you need further assistance,
+Restart Zigbee2MQTT. The coordinator should now be found. If it still fails, double-check the path and consider udev rules for persistent naming. If you need further assistance, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).
 
 ## Rollback note
 

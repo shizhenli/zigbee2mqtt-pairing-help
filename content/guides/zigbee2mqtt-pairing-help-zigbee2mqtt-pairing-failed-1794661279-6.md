@@ -31,8 +31,6 @@ Put the device into pairing mode per its manual, usually a long press until an L
 
 With permit join active, reset the device once more and watch the Zigbee2MQTT log for an incoming join or interview message. If a device line appears, pairing succeeded. If nothing appears after two attempts, the join never reached the coordinator; revisit the coordinator link and channel checks. This confirms whether the failure is radio-side or device-side.
 
-If these steps do not resolve your **zigbee2mqtt pairing failed** state,
+If these steps do not resolve your **zigbee2mqtt pairing failed** state, [ask for help](/#consult) with your log excerpt and coordinator model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and coordinator model.

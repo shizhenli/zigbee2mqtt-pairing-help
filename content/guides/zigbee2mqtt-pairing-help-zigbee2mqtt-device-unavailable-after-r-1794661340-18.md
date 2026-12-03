@@ -33,8 +33,6 @@ After restart, wait two minutes, then confirm `bridge/state` is `online` and the
 
 If clearing retained messages makes things worse, restore your broker's retained-state backup or re-pair only the affected device. This is why a **zigbee2mqtt device unavailable after restart** issue should be diagnosed before mass-deleting topics.
 
-If the state stays inconsistent,
+If the state stays inconsistent, [ask for help](/#consult) with your logs and topic dump.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and topic dump.

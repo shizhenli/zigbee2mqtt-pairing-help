@@ -29,8 +29,6 @@ After restarting, pair a router or use an existing mains-powered device. Open th
 
 ## Rollback and recovery
 
-If a recent configuration change caused the problem, restore your previous `configuration.yaml` and `database.db` from backup, then restart. This returns you to a known working state. For persistent cases where the map stays empty despite correct MQTT and adapter settings,
+If a recent configuration change caused the problem, restore your previous `configuration.yaml` and `database.db` from backup, then restart. This returns you to a known working state. For persistent cases where the map stays empty despite correct MQTT and adapter settings, [ask for help](/#consult) with your logs and configuration details.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and configuration details.

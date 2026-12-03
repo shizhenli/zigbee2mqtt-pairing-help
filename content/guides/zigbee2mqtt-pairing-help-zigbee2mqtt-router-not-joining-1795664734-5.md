@@ -31,8 +31,6 @@ After a successful join, wait two minutes, then regenerate the network map. A co
 
 If the router joined but destabilized the mesh, remove it in the frontend, power it off, and restart Zigbee2MQTT. Existing devices should reconnect on their own. If the coordinator itself stops responding, restore your last working configuration backup before further changes.
 
-If the map stays empty after these checks,
+If the map stays empty after these checks, [ask for help](/#consult) with your log excerpt and coordinator model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and coordinator model.

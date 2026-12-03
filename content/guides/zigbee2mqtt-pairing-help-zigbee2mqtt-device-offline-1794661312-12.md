@@ -29,8 +29,6 @@ Restart Zigbee2MQTT only, not the broker. Watch the device's last seen time. If 
 
 ## Rollback and recovery
 
-If the device remains unavailable, restore your previous Zigbee2MQTT configuration from a backup and restart. Then re-pair the device if needed. For persistent cases,
+If the device remains unavailable, restore your previous Zigbee2MQTT configuration from a backup and restart. Then re-pair the device if needed. For persistent cases, [ask for help](/#consult) with your logs and configuration details.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and configuration details.

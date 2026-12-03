@@ -27,8 +27,6 @@ Add the service user to the owning group, for example `sudo usermod -aG dialout 
 
 Restart Zigbee2MQTT and watch the startup log. A successful open shows the coordinator initializing and the adapter model being detected. If the log still says coordinator not found, recheck the path and group. As a rollback, remove the user from the group with `sudo gpasswd -d <user> dialout` and restore your previous configuration before further changes.
 
-If the error persists after these checks,
+If the error persists after these checks, [ask for help](/#consult) with your log output and device path.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log output and device path.

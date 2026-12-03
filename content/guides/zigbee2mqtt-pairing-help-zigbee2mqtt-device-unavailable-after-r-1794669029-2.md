@@ -31,10 +31,8 @@ After the device rejoins, toggle it once from the frontend. Confirm the state ch
 
 If the device worked before the restart, restore your last working `configuration.yaml` and `database.db` backup, then restart. This undoes any accidental coordinator or network key change. If the problem persists, capture the log from startup to the first unavailable message.
 
-For a controlled diagnosis of your specific logs,
+For a controlled diagnosis of your specific logs, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).
 
 A single **zigbee2mqtt device unavailable after restart** is usually a rejoin or coordinator timing issue, not a dead device.

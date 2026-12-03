@@ -29,8 +29,6 @@ Publish a test message to the Zigbee2MQTT base topic using an MQTT client, then 
 
 ## Rollback and Recovery
 
-If a recent configuration change caused the failure, restore the previous working mqtt section from backup and restart. Keep the coordinator connected; do not re-pair the device until MQTT publishing is stable. For guided diagnosis,
+If a recent configuration change caused the failure, restore the previous working mqtt section from backup and restart. Keep the coordinator connected; do not re-pair the device until MQTT publishing is stable. For guided diagnosis, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

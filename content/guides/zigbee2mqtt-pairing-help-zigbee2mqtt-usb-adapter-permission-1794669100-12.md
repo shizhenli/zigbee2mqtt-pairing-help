@@ -31,8 +31,6 @@ After adjusting permissions, restart Zigbee2MQTT and watch the log. A successful
 
 If the coordinator still fails, revert any recent permission changes and try the original path. Keep a note of the working configuration before further edits. If the adapter is not detected at all, check the USB cable and port.
 
-If these steps do not restore startup,
+If these steps do not restore startup, [ask for help](/#consult) with your log output and device path.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log output and device path.

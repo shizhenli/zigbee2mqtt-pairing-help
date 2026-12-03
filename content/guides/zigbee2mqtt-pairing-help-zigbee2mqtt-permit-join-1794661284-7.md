@@ -33,10 +33,8 @@ With permit join active and the device blinking in pairing mode, watch the Zigbe
 
 ## Rollback and recovery
 
-If you changed channel or coordinator settings during diagnosis, revert them and restart Zigbee2MQTT before retesting. If the device still never appears,
+If you changed channel or coordinator settings during diagnosis, revert them and restart Zigbee2MQTT before retesting. If the device still never appears, [ask for help](/#consult) with your log excerpt and device model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and device model.
 
 Remember: **zigbee2mqtt permit join** only opens the network; it cannot compensate for a device that never transmits a join request.

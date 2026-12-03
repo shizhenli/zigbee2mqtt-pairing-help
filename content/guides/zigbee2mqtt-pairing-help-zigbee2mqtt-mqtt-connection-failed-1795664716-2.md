@@ -29,8 +29,6 @@ After correcting the setting, restart Zigbee2MQTT. In the log, look for 'Connect
 
 ## Rollback and Recovery
 
-If a recent configuration change caused the failure, restore the previous `configuration.yaml` from backup and restart. Keep a copy of the working file before editing. If the issue persists after these checks,
+If a recent configuration change caused the failure, restore the previous `configuration.yaml` from backup and restart. Keep a copy of the working file before editing. If the issue persists after these checks, [ask for help](/#consult) with your log excerpt and configuration details.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and configuration details.

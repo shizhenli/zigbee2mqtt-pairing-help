@@ -29,8 +29,6 @@ Open the MQTT topic `zigbee2mqtt/bridge/networkmap` and publish `graphviz` or `r
 
 ## Rollback and recovery
 
-If changes to the adapter port or network settings caused the blank map, restore the previous configuration.yaml backup and restart. Do not re-pair devices to fix a map display issue. If the coordinator still does not appear after these checks,
+If changes to the adapter port or network settings caused the blank map, restore the previous configuration.yaml backup and restart. Do not re-pair devices to fix a map display issue. If the coordinator still does not appear after these checks, [ask for help](/#consult) with your log excerpt and adapter model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and adapter model.

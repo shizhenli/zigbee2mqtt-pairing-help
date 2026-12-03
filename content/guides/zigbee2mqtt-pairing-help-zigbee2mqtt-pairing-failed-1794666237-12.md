@@ -33,8 +33,6 @@ Place the device within one meter of the coordinator, start permit join, and res
 
 If you changed coordinator settings or firmware during diagnosis, restore your previous configuration and restart Zigbee2MQTT before returning the device to its intended location.
 
-If these checks leave you stuck,
+If these checks leave you stuck, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

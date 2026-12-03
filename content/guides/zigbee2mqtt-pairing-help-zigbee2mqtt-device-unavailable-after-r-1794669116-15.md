@@ -29,8 +29,6 @@ Power-cycle the Zigbee device once, wait two minutes, and watch its last seen va
 
 ## Rollback and recovery
 
-If you changed the coordinator path or network key during troubleshooting, restore the previous configuration and restart. Do not remove the device from the database until you have confirmed the coordinator is online, because removal forces a full re-pair. If the **zigbee2mqtt device unavailable after restart** persists after these checks,
+If you changed the coordinator path or network key during troubleshooting, restore the previous configuration and restart. Do not remove the device from the database until you have confirmed the coordinator is online, because removal forces a full re-pair. If the **zigbee2mqtt device unavailable after restart** persists after these checks, [ask for help](/#consult) with your logs and configuration.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and configuration.

@@ -29,8 +29,6 @@ After these checks, stop permit join, wait 10 seconds, and start it again. Reset
 
 ## Rollback and recovery
 
-If you changed the channel, revert it if other devices become unstable. If the device still does not appear, your **zigbee2mqtt pairing failed** due to a likely hardware or firmware mismatch. Restore your previous coordinator configuration from a backup before further changes. For personalized diagnosis,
+If you changed the channel, revert it if other devices become unstable. If the device still does not appear, your **zigbee2mqtt pairing failed** due to a likely hardware or firmware mismatch. Restore your previous coordinator configuration from a backup before further changes. For personalized diagnosis, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

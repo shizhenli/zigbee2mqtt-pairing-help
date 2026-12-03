@@ -27,8 +27,6 @@ After moving the device closer and power-cycling it, trigger a state change (pre
 ## Rollback and recovery
 If the device still drops, remove it from Zigbee2MQTT, reset the device to factory defaults, and pair once more. Keep a note of the original settings so you can restore them if needed.
 
-If these steps do not restore reporting,
+If these steps do not restore reporting, [ask for help](/#consult) with your coordinator model and the device's last_seen log.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your coordinator model and the device's last_seen log.

@@ -31,8 +31,6 @@ Add a known-good Zigbee device, such as a spare sensor, while permit join is ope
 
 ## Rollback and recovery
 
-If you changed the channel or coordinator settings, restore the previous configuration and restart Zigbee2MQTT before further testing. If the network remains unresponsive,
+If you changed the channel or coordinator settings, restore the previous configuration and restart Zigbee2MQTT before further testing. If the network remains unresponsive, [ask for help](/#consult) with your logs and coordinator model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and coordinator model.

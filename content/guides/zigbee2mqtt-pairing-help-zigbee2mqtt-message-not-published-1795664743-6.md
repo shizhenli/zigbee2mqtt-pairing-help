@@ -29,8 +29,6 @@ From the Zigbee2MQTT host, run `mosquitto_sub -h localhost -t 'zigbee2mqtt/#' -v
 
 ## Rollback and Recovery
 
-If you recently changed broker settings, revert to the last working configuration and restart Zigbee2MQTT. If the connection still fails, stop Zigbee2MQTT, verify the broker is running with `systemctl status mosquitto`, and check firewall rules on port 1883. For persistent issues,
+If you recently changed broker settings, revert to the last working configuration and restart Zigbee2MQTT. If the connection still fails, stop Zigbee2MQTT, verify the broker is running with `systemctl status mosquitto`, and check firewall rules on port 1883. For persistent issues, [ask for help](/#consult) with your logs and configuration.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and configuration.

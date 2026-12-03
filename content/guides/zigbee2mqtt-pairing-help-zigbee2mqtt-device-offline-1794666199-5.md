@@ -35,8 +35,6 @@ Restart Zigbee2MQTT once more and wait two full minutes without touching any dev
 
 ## Recovery note
 
-If you changed any settings before the restart, revert them and restart again. Avoid removing and re-pairing the device until these checks are done, since removal discards its network keys. If the state still does not return,
+If you changed any settings before the restart, revert them and restart again. Avoid removing and re-pairing the device until these checks are done, since removal discards its network keys. If the state still does not return, [ask for help](/#consult) with your log excerpt.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt.

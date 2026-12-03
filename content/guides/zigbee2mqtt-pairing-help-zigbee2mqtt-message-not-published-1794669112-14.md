@@ -29,8 +29,6 @@ From the Zigbee2MQTT host, use a terminal to subscribe to the base topic: mosqui
 
 ## Rollback and Recovery
 
-If a recent configuration change caused this, restore the previous configuration.yaml from backup and restart. If you cannot identify the cause, revert to a known-good broker setting and test again. For persistent cases,
+If a recent configuration change caused this, restore the previous configuration.yaml from backup and restart. If you cannot identify the cause, revert to a known-good broker setting and test again. For persistent cases, [ask for help](/#consult) with your log excerpt and configuration details.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and configuration details.

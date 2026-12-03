@@ -27,8 +27,6 @@ From the same machine running Zigbee2MQTT, use an MQTT client to publish a test 
 
 After correcting the settings, restart Zigbee2MQTT and confirm the log shows a successful MQTT connection. Then check that entities become available in your home automation platform. If the connection still fails, revert to your last known working configuration backup before making further changes. This restores a stable state so you can compare differences.
 
-If the **zigbee2mqtt mqtt connection failed** persists after these checks,
+If the **zigbee2mqtt mqtt connection failed** persists after these checks, [ask for help](/#consult) with your logs and configuration details.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and configuration details.

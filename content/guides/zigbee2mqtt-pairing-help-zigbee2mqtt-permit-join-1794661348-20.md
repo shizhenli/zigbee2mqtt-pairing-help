@@ -29,11 +29,9 @@ To verify, open the Zigbee2MQTT frontend, click Permit Join, and watch the Logs 
 
 ## Rollback and Recovery
 
-If changes make things worse, revert your channel or configuration changes and restart Zigbee2MQTT. If the issue persists,
+If changes make things worse, revert your channel or configuration changes and restart Zigbee2MQTT. If the issue persists, [ask for help](/#consult) with your logs and device model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and device model.
 
 ## Final Tip
 

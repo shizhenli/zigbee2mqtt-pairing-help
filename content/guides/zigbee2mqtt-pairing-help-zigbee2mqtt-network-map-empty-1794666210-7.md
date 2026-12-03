@@ -31,8 +31,6 @@ With the coordinator connected, power cycle one known router (a mains-powered Zi
 
 If you recently changed coordinator firmware or USB port, revert to the previous firmware or port. Then restart Zigbee2MQTT and refresh the map. If the map remains empty, your coordinator may need a firmware reflash or the database may be corrupted. Back up `coordinator_backup.json` before any reflash.
 
-If these steps do not resolve your **zigbee2mqtt network map empty** issue,
+If these steps do not resolve your **zigbee2mqtt network map empty** issue, [ask for help](/#consult) with your logs and configuration.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and configuration.

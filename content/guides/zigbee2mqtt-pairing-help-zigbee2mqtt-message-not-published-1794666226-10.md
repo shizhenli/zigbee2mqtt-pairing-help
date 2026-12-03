@@ -33,8 +33,6 @@ After fixing the connection, publish a test message from Zigbee2MQTT's frontend 
 
 ## Rollback Note
 
-If changes break startup, restore your previous `configuration.yaml` from backup and restart. For persistent issues,
+If changes break startup, restore your previous `configuration.yaml` from backup and restart. For persistent issues, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

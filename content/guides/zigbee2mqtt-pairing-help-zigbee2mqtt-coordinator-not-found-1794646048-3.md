@@ -29,8 +29,6 @@ Stop Zigbee2MQTT, then run a direct read test: `cat /dev/serial/by-id/<your-adap
 
 ## Rollback and recovery
 
-Before editing, copy `configuration.yaml` to `configuration.yaml.bak`. If a change makes startup worse, restore the backup and replug the adapter. If the by-id entry never appears on any port, the adapter may have failed; test it on another host before replacing it. For guided diagnosis,
+Before editing, copy `configuration.yaml` to `configuration.yaml.bak`. If a change makes startup worse, restore the backup and replug the adapter. If the by-id entry never appears on any port, the adapter may have failed; test it on another host before replacing it. For guided diagnosis, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

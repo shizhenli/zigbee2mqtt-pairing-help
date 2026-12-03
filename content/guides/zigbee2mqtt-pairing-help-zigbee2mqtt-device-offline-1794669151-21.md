@@ -29,11 +29,9 @@ After making one change at a time, trigger the device (press a button, open a se
 
 ## Rollback and Recovery
 
-If the device worked before a configuration change, revert that change and restart Zigbee2MQTT. Keep a note of the original settings so you can restore them. If the device remains offline after these steps,
+If the device worked before a configuration change, revert that change and restart Zigbee2MQTT. Keep a note of the original settings so you can restore them. If the device remains offline after these steps, [ask for help](/#consult) with your log excerpt and network map.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and network map.
 
 ## When to Stop Guessing
 

@@ -31,8 +31,6 @@ After saving changes, restart the service and watch the log for `Connected to MQ
 
 If the failure began after a configuration edit, restore your previous `configuration.yaml` from backup and restart. This returns you to a known working state so you can reapply changes one at a time.
 
-If these checks do not resolve it,
+If these checks do not resolve it, [ask for help](/#consult) with your log excerpt and broker settings.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and broker settings.

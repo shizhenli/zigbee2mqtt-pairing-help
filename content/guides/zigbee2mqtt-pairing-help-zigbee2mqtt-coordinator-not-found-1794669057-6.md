@@ -31,8 +31,6 @@ After correcting the path or permissions, restart Zigbee2MQTT. The log should sh
 
 If changes break startup, restore your previous `configuration.yaml` and udev rules, then reboot. Keep a backup before editing. If the adapter remains undetected across ports, test it on another machine to rule out hardware failure.
 
-For guided diagnosis,
+For guided diagnosis, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

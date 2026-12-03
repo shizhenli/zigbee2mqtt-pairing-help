@@ -29,8 +29,6 @@ With the coordinator connected, power on one known-working router that is alread
 
 ## Rollback note
 
-If a firmware or serial-port change caused the empty map, restore the previous coordinator firmware and port setting, restart, and confirm the map returns before changing anything else. For guided diagnosis,
+If a firmware or serial-port change caused the empty map, restore the previous coordinator firmware and port setting, restart, and confirm the map returns before changing anything else. For guided diagnosis, [ask for help](/#consult).
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult).

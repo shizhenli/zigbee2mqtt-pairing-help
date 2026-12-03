@@ -29,8 +29,6 @@ Put the device in pairing mode first, then enable permit join for 254 seconds. W
 
 ## Rollback and recovery
 
-If changes make things worse, disable permit join, restart Zigbee2MQTT, and re-enable it once. Do not leave permit join open indefinitely; close it after the test to avoid unwanted joins. If the log still shows nothing after these checks,
+If changes make things worse, disable permit join, restart Zigbee2MQTT, and re-enable it once. Do not leave permit join open indefinitely; close it after the test to avoid unwanted joins. If the log still shows nothing after these checks, [ask for help](/#consult) with your log excerpt and coordinator model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and coordinator model.

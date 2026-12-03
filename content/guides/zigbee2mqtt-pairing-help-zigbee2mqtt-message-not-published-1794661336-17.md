@@ -29,11 +29,9 @@ After fixing credentials, publish a test message: `mosquitto_pub -h <broker_ip> 
 
 ## Rollback and Recovery
 
-If changes break things, restore your previous `configuration.yaml` from backup and restart. If the issue persists,
+If changes break things, restore your previous `configuration.yaml` from backup and restart. If the issue persists, [ask for help](/#consult) with your logs and configuration details.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and configuration details.
 
 ## Final Check
 

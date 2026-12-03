@@ -31,8 +31,6 @@ Restart Zigbee2MQTT and inspect the first lines of its log. A successful start s
 
 If a recent configuration edit caused the failure, restore the previous configuration file from backup and restart. Keep a copy of the working file before further changes so you can revert quickly.
 
-If the checks above do not resolve it,
+If the checks above do not resolve it, [ask for help](/#consult) with your log excerpt and broker settings.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your log excerpt and broker settings.

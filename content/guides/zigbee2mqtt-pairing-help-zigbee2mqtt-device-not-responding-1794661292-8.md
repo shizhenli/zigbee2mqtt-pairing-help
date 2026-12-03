@@ -33,8 +33,6 @@ Trigger a physical state change every minute for five minutes. The last seen tim
 
 ## Rollback note
 
-If the device worked before a firmware or Zigbee2MQTT update, restore the previous version and re-test before changing anything else. If these checks do not restore reporting,
+If the device worked before a firmware or Zigbee2MQTT update, restore the previous version and re-test before changing anything else. If these checks do not restore reporting, [ask for help](/#consult) with your logs and last seen values.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and last seen values.

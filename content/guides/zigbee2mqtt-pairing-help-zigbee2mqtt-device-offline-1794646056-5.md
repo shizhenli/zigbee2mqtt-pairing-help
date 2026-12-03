@@ -31,8 +31,6 @@ Trigger the device manually (press a button, open a door, or change state). Watc
 
 If you changed reporting settings, revert them to the previous values. If the device still drops, remove it from Zigbee2MQTT, reset the device per its manual, and pair again. Keep the device in its final location during pairing to establish the correct route.
 
-If these steps do not restore stable reporting,
+If these steps do not restore stable reporting, [ask for help](/#consult) with your logs and device model.
 
 ![Zigbee2MQTT dashboard showing a paired device and MQTT state](/images/service-detail-960.webp "Zigbee2MQTT device pairing verification")
-
-[Ask for help](/#consult) with your logs and device model.
