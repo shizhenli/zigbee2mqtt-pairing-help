@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Device Offline After a Service Restart"
 description: "Your new Zigbee device shows unavailable after restarting Zigbee2MQTT or the broker. Follow these checks to confirm whether the device is truly offline or the state is stale."
-seo_title: "Zigbee2MQTT Device Offline After Restart: Fix Unavailable Entities"
+seo_title: "Zigbee2MQTT Device Offline After a Service Restart"
 seo_description: "Your new Zigbee device shows unavailable after restarting Zigbee2MQTT or the broker. Follow these checks to confirm whether the device is truly offline or the state is stale."
 keywords:
   - "zigbee2mqtt device offline"

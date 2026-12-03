@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Device Unavailable After Restart: Fix the Stale State"
 description: "All Zigbee2MQTT entities turn unavailable after a service or broker restart? Here's a focused fix for stale retained state and a verification test."
-seo_title: "Zigbee2MQTT Device Unavailable After Restart — Fix It"
+seo_title: "Zigbee2MQTT Device Unavailable After Restart: Fix the Stale State"
 seo_description: "All Zigbee2MQTT entities turn unavailable after a service or broker restart? Here's a focused fix for stale retained state and a verification test."
 keywords:
   - "zigbee2mqtt device unavailable after restart"

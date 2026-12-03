@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Device Offline After a Service Restart: Restore Availability"
 description: "All entities become unavailable after Zigbee2MQTT or the broker restarts. Follow these checks to diagnose and restore the device."
-seo_title: "Zigbee2MQTT Device Offline After Restart: Fix Unavailable Entities"
+seo_title: "Zigbee2MQTT Device Offline After a Service Restart: Restore Availability"
 seo_description: "All entities become unavailable after Zigbee2MQTT or the broker restarts. Follow these checks to diagnose and restore the device."
 keywords:
   - "zigbee2mqtt device offline"

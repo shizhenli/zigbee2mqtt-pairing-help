@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Permit Join Runs but No Device Appears: A Controlled Diagnosis"
 description: "Permit join is active but your new Zigbee device never shows up in Zigbee2MQTT? Follow these technician checks to isolate the cause and restore pairing."
-seo_title: "Zigbee2MQTT Permit Join Never Finds a Device: Fix It Step by Step"
+seo_title: "Zigbee2MQTT Permit Join Runs but No Device Appears: A Controlled Diagnosis"
 seo_description: "Permit join is active but your new Zigbee device never shows up in Zigbee2MQTT? Follow these technician checks to isolate the cause and restore pairing."
 keywords:
   - "zigbee2mqtt permit join"

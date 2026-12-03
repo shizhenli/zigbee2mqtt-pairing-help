@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Pairing Failed: What to Check When Permit Join Finds No Device"
 description: "Troubleshoot a Zigbee2MQTT pairing failure when permit join runs but the new device never appears. Check coordinator status, channel, and device reset, then verify with a test."
-seo_title: "Zigbee2MQTT Pairing Failed: Permit Join Finds No Device"
+seo_title: "Zigbee2MQTT Pairing Failed: What to Check When Permit Join Finds No Device"
 seo_description: "Troubleshoot a Zigbee2MQTT pairing failure when permit join runs but the new device never appears. Check coordinator status, channel, and device reset, then verify with a test."
 keywords:
   - "zigbee2mqtt pairing failed"

@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Message Not Published: Fix Broker Publishing When Connection Fails"
 description: "Troubleshoot Zigbee2MQTT when it cannot publish to the MQTT broker, leaving entities unavailable. Step-by-step checks for USB coordinator and new device setup."
-seo_title: "Zigbee2MQTT Message Not Published: Fix MQTT Connection Fails"
+seo_title: "Zigbee2MQTT Message Not Published: Fix Broker Publishing When Connection Fails"
 seo_description: "Troubleshoot Zigbee2MQTT when it cannot publish to the MQTT broker, leaving entities unavailable. Step-by-step checks for USB coordinator and new device setup."
 keywords:
   - "zigbee2mqtt message not published"

@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT MQTT Connection Failed: Diagnose and Restore Publishing"
 description: "Troubleshoot Zigbee2MQTT MQTT connection failures with a USB coordinator and new device. Check broker settings, verify publishing, and recover quickly."
-seo_title: "Zigbee2MQTT MQTT Connection Failed: Fix Broker Publishing"
+seo_title: "Zigbee2MQTT MQTT Connection Failed: Diagnose and Restore Publishing"
 seo_description: "Troubleshoot Zigbee2MQTT MQTT connection failures with a USB coordinator and new device. Check broker settings, verify publishing, and recover quickly."
 keywords:
   - "zigbee2mqtt mqtt connection failed"

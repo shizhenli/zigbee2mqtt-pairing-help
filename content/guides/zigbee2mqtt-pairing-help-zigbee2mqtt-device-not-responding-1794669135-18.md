@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Device Pairs Then Stops Responding: Fix the Silent Drop-Off"
 description: "A step-by-step technician guide to fix a Zigbee device that pairs in Zigbee2MQTT but stops reporting state shortly after, with exact checks, a verification test, and recovery steps."
-seo_title: "Zigbee2MQTT Device Not Responding After Pairing: Practical Fix"
+seo_title: "Zigbee2MQTT Device Pairs Then Stops Responding: Fix the Silent Drop-Off"
 seo_description: "A step-by-step technician guide to fix a Zigbee device that pairs in Zigbee2MQTT but stops reporting state shortly after, with exact checks, a verification test, and recovery steps."
 keywords:
   - "zigbee2mqtt device not responding"

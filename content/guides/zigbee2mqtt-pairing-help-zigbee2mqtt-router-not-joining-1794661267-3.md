@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Router Not Joining: When the Network Map Stays Empty"
 description: "Troubleshoot a Zigbee2MQTT router not joining when the network map shows no coordinator or routers. Step-by-step checks, interpretation, and verification."
-seo_title: "Zigbee2MQTT Router Not Joining: Fix an Empty Network Map"
+seo_title: "Zigbee2MQTT Router Not Joining: When the Network Map Stays Empty"
 seo_description: "Troubleshoot a Zigbee2MQTT router not joining when the network map shows no coordinator or routers. Step-by-step checks, interpretation, and verification."
 keywords:
   - "zigbee2mqtt router not joining"

@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Device Offline After Service Restart: Restore Availability"
 description: "Troubleshoot a Zigbee2MQTT device that becomes unavailable after a service restart. Check coordinator reconnection, MQTT state, and device interview to restore availability."
-seo_title: "Zigbee2MQTT Device Offline After Restart: Fix Unavailable Entities"
+seo_title: "Zigbee2MQTT Device Offline After Service Restart: Restore Availability"
 seo_description: "Troubleshoot a Zigbee2MQTT device that becomes unavailable after a service restart. Check coordinator reconnection, MQTT state, and device interview to restore availability."
 keywords:
   - "zigbee2mqtt device offline"

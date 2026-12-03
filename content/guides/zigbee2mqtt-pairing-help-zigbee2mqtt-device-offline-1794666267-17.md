@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Device Offline: Why It Drops After Pairing and How to Stabilize It"
 description: "A step-by-step troubleshooting guide to fix a Zigbee2MQTT device that pairs but then goes offline, covering signal checks, interview completion, and recovery."
-seo_title: "Zigbee2MQTT Device Offline After Pairing: Fix the Drop-Off"
+seo_title: "Zigbee2MQTT Device Offline: Why It Drops After Pairing and How to Stabilize It"
 seo_description: "A step-by-step troubleshooting guide to fix a Zigbee2MQTT device that pairs but then goes offline, covering signal checks, interview completion, and recovery."
 keywords:
   - "zigbee2mqtt device offline"

@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Device Unavailable After Restart: Restore the Missing Entity"
 description: "A step-by-step troubleshooting guide to fix a Zigbee2MQTT device that becomes unavailable after a service restart, with specific checks and a verification test."
-seo_title: "Zigbee2MQTT Device Unavailable After Restart — Fix It"
+seo_title: "Zigbee2MQTT Device Unavailable After Restart: Restore the Missing Entity"
 seo_description: "A step-by-step troubleshooting guide to fix a Zigbee2MQTT device that becomes unavailable after a service restart, with specific checks and a verification test."
 keywords:
   - "zigbee2mqtt device unavailable after restart"

@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Device Offline After Pairing: Diagnose the Drop-Off"
 description: "A practical fix for a Zigbee device that pairs but stops responding in Zigbee2MQTT. Learn exact checks, a verification test, and recovery steps."
-seo_title: "Zigbee2MQTT Device Offline After Pairing: Fix the Drop-Off"
+seo_title: "Zigbee2MQTT Device Offline After Pairing: Diagnose the Drop-Off"
 seo_description: "A practical fix for a Zigbee device that pairs but stops responding in Zigbee2MQTT. Learn exact checks, a verification test, and recovery steps."
 keywords:
   - "zigbee2mqtt device offline"

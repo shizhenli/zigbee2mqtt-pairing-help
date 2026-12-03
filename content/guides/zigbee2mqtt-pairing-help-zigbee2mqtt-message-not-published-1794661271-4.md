@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Message Not Published: When the Broker Connection Fails"
 description: "Troubleshoot Zigbee2MQTT when messages are not published and the MQTT connection fails. Step-by-step checks for broker settings, credentials, and network access."
-seo_title: "Zigbee2MQTT Message Not Published: Fix MQTT Connection Fails"
+seo_title: "Zigbee2MQTT Message Not Published: When the Broker Connection Fails"
 seo_description: "Troubleshoot Zigbee2MQTT when messages are not published and the MQTT connection fails. Step-by-step checks for broker settings, credentials, and network access."
 keywords:
   - "zigbee2mqtt message not published"

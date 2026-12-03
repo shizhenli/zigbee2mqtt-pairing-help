@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT MQTT Connection Failed: Fix Broker Publishing After Adding a Device"
 description: "Troubleshoot Zigbee2MQTT MQTT connection failed after adding a new device: check broker credentials, verify publish permissions, and restore entity availability."
-seo_title: "Zigbee2MQTT MQTT Connection Failed: Fix Broker Publishing"
+seo_title: "Zigbee2MQTT MQTT Connection Failed: Fix Broker Publishing After Adding a Device"
 seo_description: "Troubleshoot Zigbee2MQTT MQTT connection failed after adding a new device: check broker credentials, verify publish permissions, and restore entity availability."
 keywords:
   - "zigbee2mqtt mqtt connection failed"

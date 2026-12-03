@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT USB Adapter Permission: Fix Coordinator Not Found on Startup"
 description: "Zigbee2MQTT cannot open your USB coordinator at startup? Fix zigbee2mqtt usb adapter permission issues with clear checks, a verification test, and a safe rollback."
-seo_title: "Zigbee2MQTT USB Adapter Permission: Fix Coordinator Not Found"
+seo_title: "Zigbee2MQTT USB Adapter Permission: Fix Coordinator Not Found on Startup"
 seo_description: "Zigbee2MQTT cannot open your USB coordinator at startup? Fix zigbee2mqtt usb adapter permission issues with clear checks, a verification test, and a safe rollback."
 keywords:
   - "zigbee2mqtt usb adapter permission"

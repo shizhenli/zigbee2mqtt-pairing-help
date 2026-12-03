@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Device Offline: When a New Device Pairs but Stops Responding"
 description: "A practical fix for a Zigbee2MQTT device that pairs successfully but then stops reporting state, leaving it offline. Follow checks, verification, and recovery steps."
-seo_title: "Zigbee2MQTT Device Offline: Fix a Device That Pairs but Stops Responding"
+seo_title: "Zigbee2MQTT Device Offline: When a New Device Pairs but Stops Responding"
 seo_description: "A practical fix for a Zigbee2MQTT device that pairs successfully but then stops reporting state, leaving it offline. Follow checks, verification, and recovery steps."
 keywords:
   - "zigbee2mqtt device offline"

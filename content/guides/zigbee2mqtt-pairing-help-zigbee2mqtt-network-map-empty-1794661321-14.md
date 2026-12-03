@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Network Map Empty: Why the Coordinator and Routers Are Missing"
 description: "Troubleshoot an empty Zigbee2MQTT network map when the coordinator and routers do not appear. Check MQTT topics, adapter state, and map generation, then verify with a test."
-seo_title: "Zigbee2MQTT Network Map Empty: Fix Missing Coordinator and Routers"
+seo_title: "Zigbee2MQTT Network Map Empty: Why the Coordinator and Routers Are Missing"
 seo_description: "Troubleshoot an empty Zigbee2MQTT network map when the coordinator and routers do not appear. Check MQTT topics, adapter state, and map generation, then verify with a test."
 keywords:
   - "zigbee2mqtt network map empty"

@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT MQTT Connection Failed: Diagnose Broker Publishing Before Pairing"
 description: "Zigbee2MQTT cannot publish to the broker and entities stay unavailable. Check broker settings, credentials, and network reachability to restore MQTT publishing."
-seo_title: "Zigbee2MQTT MQTT Connection Failed: Fix Broker Publishing"
+seo_title: "Zigbee2MQTT MQTT Connection Failed: Diagnose Broker Publishing Before Pairing"
 seo_description: "Zigbee2MQTT cannot publish to the broker and entities stay unavailable. Check broker settings, credentials, and network reachability to restore MQTT publishing."
 keywords:
   - "zigbee2mqtt mqtt connection failed"

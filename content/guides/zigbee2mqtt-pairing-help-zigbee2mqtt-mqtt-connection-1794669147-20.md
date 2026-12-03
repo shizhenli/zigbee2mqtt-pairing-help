@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT MQTT Connection Fails: Restore Publishing to the Broker"
 description: "Troubleshoot Zigbee2MQTT MQTT connection failures when a new Zigbee device is stuck before diagnosis. Check broker settings, credentials, and network access, then verify publishing and recover safely."
-seo_title: "Zigbee2MQTT MQTT Connection Fails: Fix Broker Publishing"
+seo_title: "Zigbee2MQTT MQTT Connection Fails: Restore Publishing to the Broker"
 seo_description: "Troubleshoot Zigbee2MQTT MQTT connection failures when a new Zigbee device is stuck before diagnosis. Check broker settings, credentials, and network access, then verify publishing and recover safely."
 keywords:
   - "zigbee2mqtt mqtt connection"

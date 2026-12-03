@@ -1,7 +1,7 @@
 ---
 title: "After a Zigbee2MQTT Restart, All Entities Show Unavailable: What to Check First"
 description: "All Zigbee entities turn unavailable after a Zigbee2MQTT or broker restart? Follow these checks to confirm whether the device is truly offline and restore availability."
-seo_title: "Zigbee2MQTT Device Offline After Restart: Fix Unavailable Entities"
+seo_title: "After a Zigbee2MQTT Restart, All Entities Show Unavailable: What to Check First"
 seo_description: "All Zigbee entities turn unavailable after a Zigbee2MQTT or broker restart? Follow these checks to confirm whether the device is truly offline and restore availability."
 keywords:
   - "zigbee2mqtt device offline"

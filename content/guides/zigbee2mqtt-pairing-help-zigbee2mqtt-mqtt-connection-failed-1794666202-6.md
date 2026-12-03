@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT MQTT Connection Failed: When the Broker Refuses Publishing"
 description: "Troubleshoot Zigbee2MQTT when the MQTT connection fails and entities stay unavailable. Check broker credentials, host, port, and verification steps."
-seo_title: "Zigbee2MQTT MQTT Connection Failed: Fix Broker Publishing"
+seo_title: "Zigbee2MQTT MQTT Connection Failed: When the Broker Refuses Publishing"
 seo_description: "Troubleshoot Zigbee2MQTT when the MQTT connection fails and entities stay unavailable. Check broker credentials, host, port, and verification steps."
 keywords:
   - "zigbee2mqtt mqtt connection failed"

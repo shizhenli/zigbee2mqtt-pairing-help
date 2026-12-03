@@ -1,7 +1,7 @@
 ---
 title: "USB Coordinator Permission Denied: Restoring Zigbee2MQTT Startup"
 description: "Zigbee2MQTT cannot open your USB coordinator on startup? Learn how to check permissions, verify access, and recover safely when the coordinator is not found."
-seo_title: "Zigbee2MQTT USB Adapter Permission: Fix Coordinator Not Found"
+seo_title: "USB Coordinator Permission Denied: Restoring Zigbee2MQTT Startup"
 seo_description: "Zigbee2MQTT cannot open your USB coordinator on startup? Learn how to check permissions, verify access, and recover safely when the coordinator is not found."
 keywords:
   - "zigbee2mqtt usb adapter permission"

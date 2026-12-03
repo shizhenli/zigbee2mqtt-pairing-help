@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Device Offline After Restart: Why Entities Vanish and How to Restore Them"
 description: "After restarting Zigbee2MQTT or your broker, all entities show unavailable. Follow these checks to diagnose and restore your device without guesswork."
-seo_title: "Zigbee2MQTT Device Offline After Restart: Fix Unavailable Entities"
+seo_title: "Zigbee2MQTT Device Offline After Restart: Why Entities Vanish and How to Restore Them"
 seo_description: "After restarting Zigbee2MQTT or your broker, all entities show unavailable. Follow these checks to diagnose and restore your device without guesswork."
 keywords:
   - "zigbee2mqtt device offline"
