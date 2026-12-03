@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Coordinator Not Found: Resolve the USB Adapter Startup Error"
 description: "Troubleshoot Zigbee2MQTT coordinator not found when the USB adapter fails to open on startup. Step-by-step checks, verification, and recovery."
-seo_title: "Fix Zigbee2MQTT Coordinator Not Found: USB Adapter Startup Error"
+seo_title: "Zigbee2MQTT Coordinator Not Found: Resolve USB Adapter Startup"
 seo_description: "Troubleshoot Zigbee2MQTT coordinator not found when the USB adapter fails to open on startup. Step-by-step checks, verification, and recovery."
 keywords:
   - "zigbee2mqtt coordinator not found"

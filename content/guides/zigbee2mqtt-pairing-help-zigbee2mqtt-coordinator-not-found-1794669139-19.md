@@ -1,7 +1,7 @@
 ---
 title: "Zigbee2MQTT Coordinator Not Found: Diagnose the USB Adapter Startup Error"
 description: "Troubleshoot Zigbee2MQTT when it cannot open the USB coordinator on startup. Check device path, permissions, and port conflicts with step-by-step verification."
-seo_title: "Fix zigbee2mqtt coordinator not found: USB adapter startup error"
+seo_title: "Zigbee2MQTT Coordinator Not Found: Diagnose USB Port Conflicts"
 seo_description: "Troubleshoot Zigbee2MQTT when it cannot open the USB coordinator on startup. Check device path, permissions, and port conflicts with step-by-step verification."
 keywords:
   - "zigbee2mqtt coordinator not found"
