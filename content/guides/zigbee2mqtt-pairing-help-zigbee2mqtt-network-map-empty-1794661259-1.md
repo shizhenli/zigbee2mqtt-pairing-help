@@ -1,13 +1,13 @@
 ---
 title: "Zigbee2MQTT Network Map Empty: Why Coordinator and Routers Are Missing"
 description: "Diagnose an empty Zigbee2MQTT network map: check adapter state, MQTT topics, and LQI requests, then repair and verify the map safely."
-seo_title: "Zigbee2MQTT Network Map Empty: Fix Missing Coordinator and Routers"
+seo_title: "Zigbee2MQTT Network Map Empty: Fix Missing Mesh Nodes"
 seo_description: "Diagnose an empty Zigbee2MQTT network map: check adapter state, MQTT topics, and LQI requests, then repair and verify the map safely."
 keywords:
   - "zigbee2mqtt network map empty"
 date: "2026-11-15T19:23:48+08:00"
 publishDate: "2026-11-15T19:23:48+08:00"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Smart Home"

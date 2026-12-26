@@ -1,13 +1,13 @@
 ---
 title: "Zigbee2MQTT Pairing Failed: Coordinator, Permit-Join, Device, Logs"
 description: "Trace a failed Zigbee2MQTT pairing from coordinator state through permit-join, device reset, and logs, then verify the join and roll back safely."
-seo_title: "Zigbee2MQTT Pairing Failed: Trace the Join From Coordinator to Log"
+seo_title: "Zigbee2MQTT Pairing Failed: Coordinator & Log Triage"
 seo_description: "Trace a failed Zigbee2MQTT pairing from coordinator state through permit-join, device reset, and logs, then verify the join and roll back safely."
 keywords:
   - "zigbee2mqtt pairing failed"
 date: "2026-11-13"
 publishDate: "2026-11-13"
-lastmod: "2026-12-20T03:00:00+08:00"
+lastmod: "2026-12-26T23:25:00+08:00"
 draft: false
 categories:
   - "Smart Home"
